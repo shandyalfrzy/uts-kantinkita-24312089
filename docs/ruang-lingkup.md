@@ -11,9 +11,9 @@
 
 ## Fitur Di Luar Lingkup
 
-1. **Integrasi layanan pengantaran makanan pihak ketiga.** Fitur ini tidak menjadi prioritas rilis pertama karena fokus awal proyek adalah proses pemesanan dan pengambilan makanan di lingkungan kantin kampus.
-2. **Program loyalitas dan penukaran poin pelanggan.** Fitur ini dikecualikan agar pengembangan awal tetap berfokus pada kebutuhan utama transaksi, preorder, stok, dan laporan penjualan.
+1. **Integrasi layanan pengantaran makanan pihak ketiga.** Fitur ini tidak termasuk dalam rilis pertama karena fokus utama KantinKita adalah pemesanan dan pengambilan makanan secara langsung di lingkungan kantin kampus. Integrasi pengantaran juga membutuhkan kerja sama dengan penyedia layanan eksternal sehingga dapat menambah kompleksitas pengembangan.
+2. **Program loyalitas dan penukaran poin pelanggan.** Fitur ini tidak diprioritaskan pada rilis pertama karena bukan kebutuhan utama untuk menjalankan transaksi, preorder, pengelolaan stok, dan pemantauan penjualan. Pengembangan awal lebih difokuskan pada fungsi operasional inti kantin.
 
 ## Batasan
 
-Dokumen ini menggambarkan ruang lingkup rilis pertama KantinKita. Perubahan ruang lingkup dapat dicatat dan ditinjau melalui GitHub Issues.
+Dokumen ini menggambarkan ruang lingkup rilis pertama KantinKita. Fitur di luar lingkup dapat dipertimbangkan pada pengembangan berikutnya setelah kebutuhan utama berjalan dengan baik. Perubahan ruang lingkup dapat dicatat dan ditinjau melalui GitHub Issues.
